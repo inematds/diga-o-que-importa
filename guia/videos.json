@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "nUSIuuwwpYk",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Diga o que importa: ensine seu agente de IA com a regra 5-4-3",
+   "data": "2026-10-18",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "c4X1AQr7c04",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Diga o que importa: ensine seu agente de IA com a regra 5-4-3",
+   "data": "2026-10-18",
+   "canal": "",
+   "fonte": "auto"
+  }
+ ]
+}
